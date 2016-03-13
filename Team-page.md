@@ -33,7 +33,8 @@ all this project are managed by "software engineer" course , are mentor is "Yage
 
 
 ## **Team principels**
-1.always say the truth.
-2.use "Delphi law" each week.
-3.all the team will hanging out once a month.
+
+1. always say the truth.
+2. use "Delphi law" each week.
+3. all the team will hanging out once a month.
  
