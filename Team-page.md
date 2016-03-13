@@ -28,7 +28,7 @@ Each member have his own way of thinking and solve problems in different way.
 client:
 Organization name- "פרוייקט שי".
 
-Organization that helps deaf people and dumb people
+Organization that helps deaf people and mute people
 
 Purpose- create a web app that learn children sign-language through a game.
 
