@@ -1,7 +1,7 @@
 # SRS - Software Requirements Specification
 
 ### SRS Document: 
-[link](http://jce-il.github.io/se-class/project/se-proj03-srs-template.docx)
+[link](https://github.com/neviko/SRS/blob/master/SOR-.different.sign.docx)
 
 ### Prototype & Risk Status 
 
