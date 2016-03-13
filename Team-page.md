@@ -37,4 +37,13 @@ all this project are managed by "software engineer" course , are mentor is "Yage
 1. always say the truth.
 2. use "Delphi law" each week.
 3. all the team will hanging out once a month.
+
+
+
+## **Team communication**
+1. whatsApp group.
+2. github chat.
+3. phone call.
+
+
  
