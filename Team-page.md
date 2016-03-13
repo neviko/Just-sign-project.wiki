@@ -2,7 +2,7 @@
 
 ***
 
-## **Team members (nick names):**
+## **Team members :**
 <a href="https://github.com/ediam">
 <img src="https://avatars2.githubusercontent.com/u/17546040?v=3&s=400" alt="Linus Torvalds" width="100" height="100">
 <a href="https://github.com/uriasho">
