@@ -23,10 +23,15 @@ c)Briefings: From time to time we'll meet with the client,delegate to him the pr
 ### Initial Planning
 
 • familiarity with the organization, retrieving information in specific about the project.
+<br>
 • Project sub-division of tasks, risk management, setting goals and targets completion times, characterization and      sequencing tasks by their times.
+<br>
 • Division roles on the team.
+<br>
 • Creating a prototype to show it to the customer.
+<br>
 • start work on the project.
+<br>
 
 
 ### Risk Management
@@ -49,6 +54,5 @@ c)Briefings: From time to time we'll meet with the client,delegate to him the pr
 ### Initial Architecture
 
 ![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
-
 
 
