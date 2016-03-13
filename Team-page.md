@@ -2,7 +2,7 @@
 
 ***
 
-**## Team members (nick names):**
+## **Team members (nick names):**
 
 ***
 1. neviko
