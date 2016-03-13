@@ -1,7 +1,20 @@
 # Project Inception / Planning Page
 
 ### Process
-We use a hybrid of waterfall and Scrum processes, but this is only because the course team forced us. In reallife we are [hackers](https://vimeo.com/110554082) who don't need all of that :-)
+We use a hybrid of waterfall and Scrum processes.
+waterfall process : 
+We'll make the steps in order, at the end of each stage we'll write a document that describing the stage.
+There is no requirement that all the crew will work on the same stage.
+
+Scrum process : 
+we will make a hybrid between the meetings.
+a) Daily sprint meeting - every day (not always in the morning) we'll be update what happened the day before and about what's to do for today, so that we can stay on schedule. This meeting is done only within the group.
+
+b) Meeting Lessons learned: at this meeting we'll not speak about the product itself but to work as a team and attempt to improve our teamwork.
+
+c)Briefings: From time to time we'll meet with the client,delegate to him the product progress
+ and add things if necessary and if possible.
+
 
 ### Initial Feature List
 
@@ -9,13 +22,19 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Planning
 
+• familiarity with the organization, retrieving information in specific about the project.
+• Project sub-division of tasks, risk management, setting goals and targets completion times, characterization and      sequencing tasks by their times.
+• Division roles on the team.
+• Creating a prototype to show it to the customer.
+• start work on the project.
+
+
 ### Risk Management
 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
 | 1 | Competitors | High | Work first on new feature |
-| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 3 | New Team | Low | Diversity will help us overcome problems |
+| 2 | New Team | Low | Diversity will help us overcome problems |
 
 ## Development
 
