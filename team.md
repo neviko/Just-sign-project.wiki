@@ -13,7 +13,7 @@
 <img src="https://avatars2.githubusercontent.com/u/16311720?v=3&s=400" alt="Jessica Lord" width="100" height="100">
 
 ## Team Diversity
-We are 5 mens , the age is between 25 and 28 , we came from differents parts of the world like France , Uzbekistan, Israel
+We are 5 men , the age is between 25 and 28 , we came from differents parts of the world like France , Uzbekistan, Israel
 
 ## Client
 Organization that helps deaf people and dumb people
