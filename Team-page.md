@@ -18,7 +18,7 @@
 We are 5 men , the age is between 25 and 28 , we came from differents parts of the world like France , Uzbekistan, Israel
 
 We are from differents cities in Israel and we all studies in "Azrieli college".
-Each member have his own way of thinking and solve problems in different way.
+Each member have his own way of thinking and solving problems in different ways.
 
 
 
@@ -27,11 +27,11 @@ Each member have his own way of thinking and solve problems in different way.
 client:
 Organization name- "פרוייקט שי".
 
-Organization that helps deaf people and mute people
+Organization that helps deaf and mute children.
 
-Purpose- create a web app that learn children sign-language through a game.
+Purpose - create a web app that teaches children the sign-language through a game.
 
-This project is managed by "software engineer" course ,the professor  is "ד"ר יגל ראובן".
+This project is managed by "software engineer" course ,the instructor is "ד"ר יגל ראובן".
 
 
 ## **Other stakeholders in the project**
@@ -44,6 +44,7 @@ This project is managed by "software engineer" course ,the professor  is "ד"ר 
 1. Always say the truth.
 2. Use "Delphi law" each week.
 3. All the team will hanging out once a month.
+4. Help each other if there is a need.
 
 
 ## **Team communication**
