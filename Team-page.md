@@ -14,7 +14,7 @@
 <a href="https://github.com/Ross10">
 <img src="https://avatars2.githubusercontent.com/u/16311720?v=3&s=400" alt="Jessica Lord" width="100" height="100">
 ## **Differences between team members**
-***
+
 We are 5 men , the age is between 25 and 28 , we came from differents parts of the world like France , Uzbekistan, Israel
 
 We are from differents cities in Israel and we all studies in "Azrieli college".
@@ -23,7 +23,6 @@ Each member have his own way of thinking and solve problems in different way.
 
 
 ## **CID** (identify client)
-***
 
 client:
 Organization name- "פרוייקט שי".
@@ -35,7 +34,7 @@ Purpose- create a web app that learn children sign-language through a game.
 This project is managed by "software engineer" course ,the professor  is "ד"ר יגל ראובן".
 
 
-### Other stakeholders in the project
+## **Other stakeholders in the project**
 - Course team
 - ד"ר יגל ראובן
 - מר שריפי איתמר
