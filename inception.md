@@ -44,6 +44,9 @@ c)Briefings - From time to time we'll meet with the client, delegate to him the 
 |---|------|----------|----------|
 | 1 | Competitors | High | Work first on new feature |
 | 2 | New Team | Low | Diversity will help us overcome problems |
+| 3 | Absence of one or more team members | Medium | redivision of missions and times |
+| 4 | The client will make meaningful change in an advanced stage | Medium | finding an alternative that will please the client and won't exceed project's limits. |
+| 5 | Misunderstanding of client requirements | Low | Making an appointment with the client to discuss the details of the of the mission |
 
 ## Development
 
@@ -58,5 +61,6 @@ c)Briefings - From time to time we'll meet with the client, delegate to him the 
 ### Initial Architecture
 
 ![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
+
 
 
