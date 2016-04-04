@@ -50,6 +50,11 @@ the admin will be able to add/remove/change any data from data base.
 
 ### Persistence
 
+The data will be saved in MongoDB:
+manager will be able to edit all user data.
+the score table will be seved for each user.
+
+
 ### Non-functional Requirements
 
 ### Initial Test Plan
