@@ -62,17 +62,6 @@ Quality - reliability, availability and flexible to changes.
 technology- new technology.
 
 
-### risk managment 
-|   | Risk | Severity | Response |
-|---|------|----------|----------|
-| 1 | The computer will break | low| Work with a tepmorary computer |
-| 2 | New Team | Low | Diversity will help us overcome problems |
-| 3 | Absence of one or more team members | Medium | redivision of missions and times |
-| 4 | The client will make meaningful change in an advanced stage | Medium | finding an alternative that will please the client and won't exceed project's limits. |
-| 5 | Misunderstanding of client requirements | Low | Making an appointment with the client to discuss the details of the of the mission. |
-| 6 | The chemistry between the team members will be bad | Low | We will set a staff meeting. |
-
-
 ### Initial Test Plan
 
 ## Related Documentation
