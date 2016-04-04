@@ -2,11 +2,43 @@
 
 ## Document Goals
 1-Describe the system and the software components.
+
 2-Agreement and understanding of the software's implementation among all the team members.
+
 3-Efficient and unified programming of the software.
+
 4-Contribute for planning the software proccess on the best side.
 
+
+
 ### Main Product Features
+
+#### 1 - register
+any user will be able to register to the app, and enjoy all the app features and specially the score table. 
+at the registeration the user will be asked to fill user name and password.
+
+
+#### 2 - sign in
+any register user can use the app after entering username and password.
+
+
+#### 3 - game mode
+
+any registered user can play "trivia" game, and his score will be passed to the score table.
+
+
+#### 4 - learn mode
+
+any registered user can learn new words by watching short video clips,
+the words will be sorted by categories.
+
+
+#### 4 - administrator
+
+the admin will be able to add/remove/change any data from data base. 
+
+
+
 
 ## UML Diagrams
 
