@@ -76,6 +76,6 @@ technology- new technology.
 ### Initial Test Plan
 
 ## Related Documentation
-- [Risk Management](./inception#Risk management)
+- [Risk Management](./inception#Risk-management)
 - [[user manual]]
 - [[SDS Review Summary]]
