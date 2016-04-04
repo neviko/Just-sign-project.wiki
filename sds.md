@@ -13,29 +13,29 @@
 
 ### Main Product Features
 
-#### 1 - register
-any user will be able to register to the app, and enjoy all the app features and specially the score table. 
-at the registeration the user will be asked to fill user name and password.
+#### 1 - Register
+Any user will be able to register to the app, and enjoy all the app features and specially the score table. 
+At the registeration the user will be asked to fill user name and password.
 
 
-#### 2 - sign in
-any register user can use the app after entering username and password.
+#### 2 - Sign in
+Any register user can use the app after entering username and password.
 
 
-#### 3 - game mode
+#### 3 - Game mode
 
-any registered user can play "trivia" game, and his score will be passed to the score table.
+Any registered user can play "trivia" game, and his score will be passed to the score table.
 
 
-#### 4 - learn mode
+#### 4 - Learn mode
 
-any registered user can learn new words by watching short video clips,
+Any registered user can learn new words by watching short video clips,
 the words will be sorted by categories.
 
 
-#### 4 - administrator
+#### 4 - Administrator
 
-the admin will be able to add/remove/change any data from data base. 
+The admin will be able to add/remove/change any data from data base. 
 
 
 
@@ -51,7 +51,7 @@ the admin will be able to add/remove/change any data from data base.
 ### Persistence
 
 The data will be saved in MongoDB:
-manager will be able to edit all user data.
+Manager will be able to edit all user data.
 the score table will be seved for each user.
 
 
