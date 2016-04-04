@@ -38,7 +38,7 @@ c)Briefings - From time to time we'll meet with the client, delegate to him the 
 <br>
 
 
-### Risk management 
+### Risk-management 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
 | 1 | The computer will break | low| Work with a tepmorary computer |
