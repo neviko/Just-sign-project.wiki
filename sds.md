@@ -57,6 +57,11 @@ the score table will be seved for each user.
 
 ### Non-functional Requirements
 
+Performance - we want a super fast appication.
+Quality - reliability, availability and flexible to changes.
+technology- new technology.
+
+
 ### Initial Test Plan
 
 ## Related Documentation
