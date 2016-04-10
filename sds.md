@@ -47,6 +47,8 @@ The admin will be able to add/remove/change any data from data base.
 ### CRC Cards & Class Diagrams
 
 ### Behaviour : Sequence and/or State Diagrams
+- [Risk Management](./Diff-sign-project/SquenceDiagram Game.jpg)
+
 
 ### Persistence
 
