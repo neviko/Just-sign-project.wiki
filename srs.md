@@ -1,9 +1,7 @@
 # SRS - Software Requirements Specification
 
 ### SRS Document: 
-[SRS 1.0](https://github.com/neviko/SRS/blob/master/SOR-.different.sign.docx)
-
-[SRS 1.1](https://github.com/neviko/Diff-sign-project/blob/master/SRS-hebrew%20new.docx)
+[SRS 1.1](https://github.com/neviko/Diff-sign-project/tree/master/Requirements/SRS-hebrew.doc)
 ### Prototype & Risk Status 
 
 ## Introduction
