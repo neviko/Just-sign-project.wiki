@@ -45,10 +45,12 @@ The admin will be able to add/remove/change any data from data base.
 ### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
+[class diagram](https://github.com/neviko/Diff-sign-project/blob/master/class%20diagrm.png)
 
 ### Behaviour : Sequence and/or State Diagrams
 - [SquenceDiagram Game](https://github.com/neviko/Diff-sign-project/blob/master/SquenceDiagram%20Game.jpg)
 
+- [SquenceDiagram learning](https://github.com/neviko/Diff-sign-project/blob/master/SquenceDiagram%20learning.jpg)
 
 ### Persistence
 
