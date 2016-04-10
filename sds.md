@@ -44,13 +44,15 @@ The admin will be able to add/remove/change any data from data base.
 
 ### Deployment Diagrams
 
-### CRC Cards & Class Diagrams
-[class diagram](https://github.com/neviko/Diff-sign-project/blob/master/class%20diagrm.png)
+### CRC Cards & Class Diagrams  
+[class diagram](https://github.com/neviko/Diff-sign-project/blob/master/Design/classDiagram.jpg)
+
+[CRC Cards](https://github.com/neviko/Diff-sign-project/blob/master/Design/CRC.jpg)
 
 ### Behaviour : Sequence and/or State Diagrams
-- [SquenceDiagram Game](https://github.com/neviko/Diff-sign-project/blob/master/SquenceDiagram%20Game.jpg)
+- [SquenceDiagram Game](https://github.com/neviko/Diff-sign-project/blob/master/Design/SquenceDiagram%20Game.jpg)
 
-- [SquenceDiagram learning](https://github.com/neviko/Diff-sign-project/blob/master/SquenceDiagram%20learning.jpg)
+- [SquenceDiagram learning](https://github.com/neviko/Diff-sign-project/blob/master/Design/SquenceDiagram%20learning.jpg)
 
 ### Persistence
 
@@ -69,6 +71,6 @@ technology- new technology.
 ### Initial Test Plan
 
 ## Related Documentation
-- [Risk Management](./inception#risk-management)
+- [Risk Management](https://github.com/neviko/Diff-sign-project/wiki/inception#risk-management)
 - [[user manual]]
 - [[SDS Review Summary]]
