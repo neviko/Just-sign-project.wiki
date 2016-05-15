@@ -1,0 +1,17 @@
+## Overview
+This document defines the manner required for further development. ZFR organize the management and infrastructure aspects.
+
+## Milestones
+* Iteration 0 - ZFR
+* Iteration 1 - MVP - Minimum Viable Product
+* Iteration 2 - Database and Mapify Plugin
+* Iteration 3 - Content, UI and Mapify
+* Iteration 4 - Wordpress template, Plugin installation and tests
+
+## [Issues](https://github.com/neviko/Diff-sign-project/issues)
+## [Product Backlog](https://github.com/neviko/Diff-sign-project/labels/Backlog)
+## Iteration 1 Planning
+## Bug Report
+[Bug Report Page]( https://github.com/neviko/Diff-sign-project/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
+
+
