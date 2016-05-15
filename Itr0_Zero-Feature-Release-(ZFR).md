@@ -21,4 +21,4 @@ This document defines the manner required for further development. ZFR organize 
 [Bug Report Page](https://github.com/neviko/Diff-sign-project/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
 
 ## Prototype
-prototype [web-app](https://google.com)
+prototype [web-app](http://diffsign-app.azurewebsites.net/)
