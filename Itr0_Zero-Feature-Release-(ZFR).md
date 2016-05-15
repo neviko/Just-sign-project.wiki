@@ -11,7 +11,14 @@ This document defines the manner required for further development. ZFR organize 
 ## [Issues](https://github.com/neviko/Diff-sign-project/issues)
 ## [Product Backlog](https://github.com/neviko/Diff-sign-project/labels/0%20-%20Backlog)
 ## Iteration 1 Planning
+* Familiarity with Angular, MongoDB, node.js, Azure
+* Construction of the first page
+* Create a dummy DB
+* Create the basic home page
+* Open Mlab user
+
 ## Bug Report
-[Bug Report Page]( https://github.com/neviko/Diff-sign-project/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
+[Bug Report Page](https://github.com/neviko/Diff-sign-project/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
 
-
+## Prototype
+prototype [web-app](https://google.com)
