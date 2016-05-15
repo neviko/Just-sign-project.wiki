@@ -9,7 +9,7 @@ This document defines the manner required for further development. ZFR organize 
 * Iteration 4 - Wordpress template, Plugin installation and tests
 
 ## [Issues](https://github.com/neviko/Diff-sign-project/issues)
-## [Product Backlog](https://github.com/neviko/Diff-sign-project/labels/Backlog)
+## [Product Backlog](https://github.com/neviko/Diff-sign-project/labels/0%20-%20Backlog)
 ## Iteration 1 Planning
 ## Bug Report
 [Bug Report Page]( https://github.com/neviko/Diff-sign-project/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
