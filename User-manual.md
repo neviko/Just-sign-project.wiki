@@ -41,9 +41,11 @@ Node - the server will run with Node
 
 4- Game mode - very fun and usefull competitive trivia game.
 
+<img src="https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/pointUs_page.png" alt="triviaGame" width="500" height="300">
 
 5- Contact us page - for report to the panel about wrong content and some other comments.
 
+<img src="https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/contact_page.png" alt="contact_page" width="500" height="300">
 
 
 
