@@ -1,0 +1,34 @@
+This manual will help you to use the diffSign app system. The system is mainly based on MEAN tech (new technology),
+in our app you will learn sign language .
+The user will be able to choose if learn by trivia game or by videos and photos.
+
+
+## MEAN 
+
+Mongo - db
+Express - route on the server
+Angular - develop language
+Node - the server will run with Node
+
+
+
+# Website content
+
+### On our website we support :
+
+
+1-register (for new users).
+
+
+
+
+2-sign in page (for registers users).
+3-learning mode - learn letters and words (sorted by categories videos).
+4- Game mode - very fun and usefull competitive trivia game.
+5- Contact us page - for report to the panel about wrong content and some other comments.
+
+
+
+
+
+ 
