@@ -26,8 +26,14 @@ Node - the server will run with Node
 
 
 2-sign in page (for registers users).
+
+
 3-learning mode - learn letters and words (sorted by categories videos).
+
+
 4- Game mode - very fun and usefull competitive trivia game.
+
+
 5- Contact us page - for report to the panel about wrong content and some other comments.
 
 
