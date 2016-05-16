@@ -38,9 +38,6 @@ Node - the server will run with Node
 <img src="https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/learning_mode.png" alt="learning_mode" width="500" height="300">
 
 
-<img src="https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/learning_mode.png
-" alt="learning_mode" width="500" height="300">
-
 
 4- Game mode - very fun and usefull competitive trivia game.
 
