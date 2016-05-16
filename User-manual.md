@@ -14,6 +14,10 @@ Angular - develop language
 Node - the server will run with Node
 
 
+# install
+
+Diff-sign is a web application so there is no need to install anything.
+
 
 # Website content
 
