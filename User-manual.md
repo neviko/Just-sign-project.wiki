@@ -30,7 +30,12 @@ Node - the server will run with Node
 2-sign in page (for registers users).
 
 
+<img src="https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/kapara.png" alt="learning_mode" width="500" height="300">
+
+
 3-learning mode - learn letters and words (sorted by categories videos).
+
+<img src="https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/learning_mode.png" alt="learning_mode" width="500" height="300">
 
 
 <img src="https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/learning_mode.png
