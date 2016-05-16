@@ -22,7 +22,7 @@ Node - the server will run with Node
 
 1-register (for new users).
 
-
+![](Diff-sign-project/wiki_documents/singUp_page.png)
 
 
 2-sign in page (for registers users).
