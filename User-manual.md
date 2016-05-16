@@ -22,13 +22,19 @@ Node - the server will run with Node
 
 1-register (for new users).
 
-![](Diff-sign-project/wiki_documents/singUp_page.png)
+
+
+<img src="https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/singUp_page.png" alt="singUp_page" width="500" height="300">
 
 
 2-sign in page (for registers users).
 
 
 3-learning mode - learn letters and words (sorted by categories videos).
+
+
+<img src="https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/learning_mode.png
+" alt="learning_mode" width="500" height="300">
 
 
 4- Game mode - very fun and usefull competitive trivia game.
