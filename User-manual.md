@@ -1,3 +1,6 @@
+#USER MANUAL PAGE 
+
+
 This manual will help you to use the diffSign app system. The system is mainly based on MEAN tech (new technology),
 in our app you will learn sign language .
 The user will be able to choose if learn by trivia game or by videos and photos.
