@@ -7,5 +7,5 @@
 * Scrum Master: Uria
 * Product Owner: Aryeh
 
-## [Issues](https://github.com/neviko/Diff-sign-project/issues)
+## [Issues](https://github.com/neviko/Diff-sign-project/milestones/Iteration1-MVP)
 ## Iteration Result
