@@ -12,6 +12,7 @@
 * Create the basic home page
 * Open Mlab user
 * Upload clips to blob storage
+* First approach for developing learning mode
 
 ## Roles
 * Scrum Master: Uria
@@ -27,6 +28,7 @@
 * We created a dummy database
 * We open a Mlab user
 * We have uploaded and sorted all the clip into the blob storage
+* We start to develop the learning mode
 
 ## Team Cooperation
 We splited to small teams and pairs,to advance on our application 
