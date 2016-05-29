@@ -18,7 +18,6 @@
 * Scrum Master: Uria
 * Product Owner: Aryeh
 
-## [Issues](https://github.com/neviko/Diff-sign-project/milestones/Iteration1-MVP)
 
 ## Iteration Result
 * We all invested our time to learn and practice angular, mongo , node.js , Azure , bootstrap
@@ -45,7 +44,7 @@ We are ready for the next iteration
 ## Iteration Conclusion
 
 ## Closed Issues
-
+* https://github.com/neviko/Diff-sign-project/issues?utf8=%E2%9C%93&q=milestone%3AIteration1-MVP+
 ## Demonstration:
 * Login
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/login.bmp)
