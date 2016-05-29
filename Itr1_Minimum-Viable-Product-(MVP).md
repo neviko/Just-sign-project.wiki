@@ -44,6 +44,23 @@ We are ready for the next iteration
 ## Closed Issues
 
 ## Demonstration:
+* Login
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/login.bmp)
+
+* Home page
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/home.bmp)
+
+* Learning Mode
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/learning_mode.bmp)
+
+* Learning general words
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/learning_general.bmp)
+
+* Learning Letters
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/learning_letters.bmp)
+
+* Trivia
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/trivia.bmp)
 
 ## Code review
 
