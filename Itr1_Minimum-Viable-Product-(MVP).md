@@ -33,3 +33,20 @@ We splited to small teams and pairs,to advance on our application
 ## Tasks Status
 All things that we plan for the iteration 1 are done.
 We are ready for the next iteration
+
+
+## Meeting Summary
+
+## Points Summary
+
+## Iteration Conclusion
+
+## Closed Issues
+
+## Demonstration:
+
+## Code review
+
+## Testing
+
+## Next Iteration
