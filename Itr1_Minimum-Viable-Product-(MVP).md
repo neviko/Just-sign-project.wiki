@@ -44,7 +44,8 @@ We are ready for the next iteration
 ## Iteration Conclusion
 
 ## Closed Issues
-* https://github.com/neviko/Diff-sign-project/issues?utf8=%E2%9C%93&q=milestone%3AIteration1-MVP+
+* https://github.com/neviko/Diff-sign-project/issues?utf8=%E2%9C%93&q=milestone%3AIteration1-MVP
+
 ## Demonstration:
 * Login
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/login.bmp)
