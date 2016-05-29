@@ -8,6 +8,9 @@
   -Contact Page
 * Construction of the style of the application 
 * Arrangement of the application files
+* Create a dummy DB
+* Create the basic home page
+* Open Mlab user
 
 ## Roles
 * Scrum Master: Uria
@@ -20,7 +23,13 @@
 * The struct of the application has been built. The preview was uploaded to server.
 * The style of the application was been done 
 * The files are sorted according to the logic of the application
+* We created a dummy database
+* We open a Mlab user
 
 
 ## Team Cooperation
 We splited to small teams and pairs,to advance on our application 
+
+## Tasks Status
+All things that we plan for the iteration 1 are done.
+We are ready for the next iteration
