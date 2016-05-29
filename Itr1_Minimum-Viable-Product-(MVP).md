@@ -1,11 +1,11 @@
 ## Iteration Goals
 * Familiarity with Angular, MongoDB, node.js, Azure , bootstrap.
 * Construction of the struct of the application:
-  Login page
-  Home page
-  Learning mode
-  Game mode
-  Contact Page
+  -Login page
+  -Home page
+  -Learning mode
+  -Game mode
+  -Contact Page
 * Construction of the style of the application 
 * Arrangement of the application files
 
