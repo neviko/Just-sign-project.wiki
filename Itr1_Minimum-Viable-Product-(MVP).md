@@ -43,9 +43,9 @@ We are ready for the next iteration
 
 ####Start-Iteration Meeting
 
-Planned points for this iteration.
-Split tasks between team members.
-Build the wiki iteration structure.
+*Planned points for this iteration.
+*Split tasks between team members.
+*Build the wiki iteration structure.
 
 ####End-Iteration Meeting
 
