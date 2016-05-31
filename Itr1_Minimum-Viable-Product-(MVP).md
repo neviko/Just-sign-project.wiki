@@ -86,6 +86,5 @@ We are ready for the next iteration
 
 ## Code review
 
-## Testing
 
 ## Next Iteration
