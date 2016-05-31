@@ -13,6 +13,6 @@
 * [User Manual](https://github.com/neviko/Diff-sign-project/wiki/user-manual)
 
 * Iterations
- * [Iteration 0](https://github.com/neviko/Diff-sign-project/wiki/Itr0_Zero-Feature-Release-(ZFR))
- * [Iteration 1](https://github.com/neviko/Diff-sign-project/wiki/Itr1_Minimum-Viable-Product-(MVP))
- * [Iteration 2](https://github.com/neviko/Diff-sign-project/wiki/iterations-2)
+ * [Iteration 0](https://github.com/neviko/Diff-sign-project/wiki/Iteration-0---ZFR)
+ * [Iteration 1](https://github.com/neviko/Diff-sign-project/wiki/Iteration-1---MVP)
+ * [Iteration 2](https://github.com/neviko/Diff-sign-project/wiki/iterations-2---ASM)
