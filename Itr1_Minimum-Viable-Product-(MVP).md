@@ -67,7 +67,7 @@ We are ready for the next iteration
 
 ## Demonstration:
 * Login
-![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/login.bmp)
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/singUp_page.png)
 
 * Home page
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/welcom_page.png)
@@ -75,11 +75,6 @@ We are ready for the next iteration
 * Learning Mode
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/learning_mode.png)
 
-* Learning general words
-![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/learning_general.bmp)
-
-* Learning Letters
-![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/learning_letters.bmp)
 
 * Trivia
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/pointUs_page.png)
