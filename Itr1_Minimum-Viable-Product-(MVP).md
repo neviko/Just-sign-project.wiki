@@ -70,7 +70,7 @@ We are ready for the next iteration
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/login.bmp)
 
 * Home page
-![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/home.bmp)
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/homePage.png)
 
 * Learning Mode
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/learning_mode.bmp)
