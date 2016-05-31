@@ -66,17 +66,27 @@ We are ready for the next iteration
 * https://github.com/neviko/Diff-sign-project/issues?utf8=%E2%9C%93&q=milestone%3AIteration1-MVP
 
 ## Demonstration:
+
+
 * Login
+
+
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/singUp_page.png)
 
 * Home page
+
+
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/welcom_page.png)
 
 * Learning Mode
+
+
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/learning_mode.png)
 
 
 * Trivia
+
+
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/pointUs_page.png)
 
 ## Code review
