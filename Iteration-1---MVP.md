@@ -63,6 +63,12 @@ We are ready for the next iteration
 * separate the logic into services and make the controller clear from logic code.
 
 ## Closed Issues
+you can see it here on this photo or on Github by clicking this Link : 
+
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/it1-closed.png)
+
+
+
 * https://github.com/neviko/Diff-sign-project/issues?utf8=%E2%9C%93&q=milestone%3AIteration1-MVP
 
 ## Demonstration:
