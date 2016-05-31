@@ -44,15 +44,12 @@ We are ready for the next iteration
 ####Start-Iteration Meeting
 
 * Planned points for this iteration.
-
 * Split tasks between team members.
-
 * Build the wiki iteration structure.
 
 ####End-Iteration Meeting
 
 * View iteration result.
-
 * Testing the iteration result and open issues on bugs.
 * fixed the bugs that we found.
 * Re-write the iteration result wiki.
@@ -60,6 +57,10 @@ We are ready for the next iteration
 ## Points Summary
 
 ## Iteration Conclusion
+* The distributing roles were good and we'll continue with this attitude on the next iterations.
+* Each of the team member can handle with MEAN app tech.
+* MEAN app is friendly to the developer and easy to learn.
+* separate the logic into services and make the controller clear from logic code.
 
 ## Closed Issues
 * https://github.com/neviko/Diff-sign-project/issues?utf8=%E2%9C%93&q=milestone%3AIteration1-MVP
