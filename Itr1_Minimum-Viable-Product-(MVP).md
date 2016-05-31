@@ -43,18 +43,19 @@ We are ready for the next iteration
 
 ####Start-Iteration Meeting
 
-Planned points for this iteration.
+* Planned points for this iteration.
 
-Split tasks between team members.
+* Split tasks between team members.
 
-Build the wiki iteration structure.
+* Build the wiki iteration structure.
 
 ####End-Iteration Meeting
 
-View iteration result.
-Testing the iteration result and open issues on bugs.
-fixed the bugs that we found.
-Re-write the iteration result wiki.
+* View iteration result.
+
+* Testing the iteration result and open issues on bugs.
+* fixed the bugs that we found.
+* Re-write the iteration result wiki.
 
 ## Points Summary
 
