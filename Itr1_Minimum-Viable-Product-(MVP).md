@@ -70,10 +70,10 @@ We are ready for the next iteration
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/login.bmp)
 
 * Home page
-![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/homePage.png)
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/welcom_page.png)
 
 * Learning Mode
-![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/learning%20mode.png)
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/learning_mode.png)
 
 * Learning general words
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/learning_general.bmp)
@@ -82,7 +82,7 @@ We are ready for the next iteration
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/learning_letters.bmp)
 
 * Trivia
-![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/trivia.bmp)
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/pointUs_page.png)
 
 ## Code review
 
