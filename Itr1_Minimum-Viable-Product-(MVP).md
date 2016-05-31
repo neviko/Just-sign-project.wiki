@@ -73,7 +73,7 @@ We are ready for the next iteration
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/homePage.png)
 
 * Learning Mode
-![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/learning_mode.bmp)
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/learning%20mode.png)
 
 * Learning general words
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/demonstrate/learning_general.bmp)
