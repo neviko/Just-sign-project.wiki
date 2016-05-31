@@ -22,7 +22,7 @@
 ## Iteration Result
 * We all invested our time to learn and practice angular, mongo , node.js , Azure , bootstrap
 * The struct of the application has been built. The preview was uploaded to server.
-* The style of the application was been done 
+* We made a first style to the application. 
 * The files are sorted according to the logic of the application
 * We created a dummy database
 * We open a Mlab user
