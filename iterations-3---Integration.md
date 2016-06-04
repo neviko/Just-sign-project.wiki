@@ -4,7 +4,7 @@ The main goal of this iteration is to develop the Trivia game logic - connect it
 ### List of goals:
 
 * connect the DB to the Trivia game and Learning mode.
-* make the Trivia game logic and add some features like timers,score and failures.
+* finish the Trivia game logic and add some features like timers,score and failures.
 * open services that will holds the logic and will make the Trivia- Controller more readable.
 * check all the videos from the client and make sure there is no any mistakes.
 * Complete unfinished goals from the previous iteration.
