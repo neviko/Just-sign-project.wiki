@@ -10,6 +10,21 @@ The main goal of this iteration is to develop the Trivia game logic - connect it
 
 
 
+#Team Meetings
+
+<b>Start-Iteration Meeting</b>
+
+Planned points for this iteration.
+Build the wiki iteration structure.
+we choose other scrum master to divide the tasks between the crew.
+
+<b>End-Iteration Meeting</b>
+
+View the iteration result. check what completed.
+Testing the iteration result and open issues on bugs.
+fixed the iteration result and make a list for iteration 4
+
+
 #Tests:
 
 * we have our tests for checking if the video is loading from the DB.
