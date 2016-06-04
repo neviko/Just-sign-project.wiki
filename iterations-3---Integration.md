@@ -7,6 +7,7 @@ The main goal of this iteration is to develop the Trivia game logic - connect it
 * make the Trivia game logic and add some features like timers,score and failures.
 * open services that will holds the logic and will make the Trivia- Controller more readable.
 * check all the videos from the client and make sure there is no any mistakes.
+* Complete unfinished goals from the previous iteration.
 
 
 
@@ -24,6 +25,10 @@ View the iteration result. check what completed.
 Testing the iteration result and open issues on bugs.
 fixed the iteration result and make a list for iteration 4
 
+
+#Team Cooperation
+
+We continue to work as separated teams - server's side and client's side.
 
 #Tests:
 
