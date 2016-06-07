@@ -26,9 +26,24 @@ Testing the iteration result and open issues on bugs.
 fixed the iteration result and make a list for iteration 4
 
 
+#Issues
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/issue%201...I3..jpg)
+
+
+
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/issue2...I3..png)
+
+
+
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/issue3...I3..png)
+
+
+
+
+
 #Team Cooperation
 
-We continue to work as separated teams - server's side and client's side.
+We continue to work as separated teams - front-end side and back-end side.
 
 #Tests:
 
