@@ -12,6 +12,8 @@
 
 * [User Manual](https://github.com/neviko/Diff-sign-project/wiki/user-manual)
 
+* [Peer Evaluation](https://docs.google.com/forms/d/1kwbQK1jjDF6oIEhnpmhSiPjrd1ZHADa3xdKgjt9HfVI/viewform)
+
 * Iterations
  * [Iteration 0](https://github.com/neviko/Diff-sign-project/wiki/Iteration-0---ZFR)
  * [Iteration 1](https://github.com/neviko/Diff-sign-project/wiki/Iteration-1---MVP)
