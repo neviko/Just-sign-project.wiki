@@ -10,6 +10,10 @@ The main goal of this iteration is to develop the Trivia game logic - connect it
 * Complete unfinished goals from the previous iteration.
 
 
+#Rules
+Scrum Master: neviko
+Product Owner: Arie
+
 
 #Team Meetings
 
@@ -39,6 +43,13 @@ fixed the iteration result and make a list for iteration 4
 
 
 
+#Iteration Results
+* we connect to the DB and able to use data from DB .
+* we finish the Trivia game logic and adding timers,score and failures.
+* we fix all trivia bugs.
+* we open trivia service that will holds the logic and will make the Trivia- Controller more readable.
+* we checked all the videos from the client and make sure there is no any mistakes.
+* we done unfinished goals from the previous iteration.
 
 
 #Team Cooperation
@@ -51,3 +62,18 @@ We continue to work as separated teams - front-end side and back-end side.
 * we will use the Chrome tools as a developer tools, to debug and check some errors that come from our checks functions.
 * we gave the little brothers of the team members to check the game - <b>kids are intended to be our customers</b>.
 * we gave to a student that not in our crew, that have an ideas to extreme cases to check our application.
+
+
+#Status and improvment by images
+
+
+
+
+# Iteration conclusions
+
+* we finish all our tasks
+* we need to keep on unify design
+* we need to be more matched about "everyBody" area code.
+* our team meatting is perfect!
+* all team members work fine !
+* on the next iteration we need to speed up and finish our project
