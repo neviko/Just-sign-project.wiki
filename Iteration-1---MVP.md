@@ -31,7 +31,7 @@
 
 ## Team Cooperation
 We splited to small teams and pairs,to advance on our application 
-Those who built the DB will continue with DB and testing it. Those who start with the Trivia Game will continue with the logic of the game. one team member of the team will make the font site -  bootstrap and the css.
+Those who built the DB will continue with DB and testing it. Those who start with the Trivia Game will continue with the logic of the game. one team member of the team will make the general site -  learning mode bootstrap and the css.
 
 ## Tasks Status
 All things that we plan for the iteration 1 are done.
