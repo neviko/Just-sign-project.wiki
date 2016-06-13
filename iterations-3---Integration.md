@@ -2,13 +2,13 @@
 The main goal of this iteration is to develop the Trivia game logic and develop the style of the learning mode - connect it with the DB , and to give the feeling of a real application that we can present to the client, that holds DB and connected. 
 
 ### List of goals:
-
-* connect the DB to the Trivia game and Learning mode.
-* finish the Trivia game logic and add some features like timers,score and failures.
-* open services that will holds the logic and will make the Trivia- Controller more readable.
-* check all the videos from the client and make sure there is no any mistakes.
+* Connect the DB to the Trivia game and Learning mode
+* Finish the Trivia game logic and add some features like timers,score and failures
+* Open services that will holds the logic and will make the Trivia- Controller more readable
+* Check all the videos from the client and make sure there is no any mistakes
 * Developing the style of the learning mode
-* Complete unfinished goals from the previous iteration.
+* Complete fill the DataBase with the Documents
+* Create contact page with node malier
 
 
 #Rules
