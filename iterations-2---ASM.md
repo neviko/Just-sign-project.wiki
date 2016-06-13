@@ -31,6 +31,10 @@
    + We added data to the collection (but not finished yet)  
    + All the route is now working with mongo express
 
+
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/viewDb.png)
+
+
 * Blob Storage:
   + We have uploaded the clips into the data storage
 
