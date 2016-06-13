@@ -13,7 +13,12 @@
 * Product Owner: Arie
 
 ## Issues
-* Diff-sign-project/wiki_documents/Itr2/afterItr2.png
+*Opened issues
+![](Diff-sign-project/wiki_documents/Itr2/beforeItr2.png)
+
+* Closed issues
+![](Diff-sign-project/wiki_documents/Itr2/afterItr2.png)
+
 
 ## Iteration Result
 
