@@ -1,13 +1,13 @@
 #Iteration goals:
-The main goal of this final iteration is to make the final changes, after show the site to Arie - the product owner, we will make some design change and final changes.
+The main goal of this final iteration is to make the final changes, after show the site to Arie - the product owner, we will make some design change and final changes and makes the site fit to mobile.
 
 ### List of goals:
 
-* connect the DB to the Trivia game and Learning mode.
-* finish the Trivia game logic and add some features like timers,score and failures.
-* open services that will holds the logic and will make the Trivia- Controller more readable.
-* check all the videos from the client and make sure there is no any mistakes.
-* Complete unfinished goals from the previous iteration.
+* change the style and links due to the Owner request.
+* make a suitable mobile site.
+* check the web application for bugs.
+* make a login system (if we have enough time).
+
 
 
 #Rules
@@ -22,6 +22,7 @@ Product Owner: Arie
 Planned points for this iteration.
 Build the wiki iteration structure.
 we choose other scrum master to divide the tasks between the crew.
+
 
 <b>End-Iteration Meeting</b>
 
