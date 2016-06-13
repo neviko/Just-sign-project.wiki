@@ -11,7 +11,7 @@
 * Create a dummy DB
 * Create the basic home page
 * Open Mlab user
-* Start uploading clips to blob storage
+* Uploading clips to blob storage
 * First approach for developing learning mode
 
 ## Roles
@@ -26,8 +26,8 @@
 * The files are sorted according to the logic of the application
 * We created a dummy database
 * We open a Mlab user
-* We have uploaded and sorted all the clip into the blob storage
 * We start to develop the learning mode
+* We have uploaded and sorted only part of the clip into the blob storage
 
 ## Team Cooperation
 We splited to small teams and pairs,to advance on our application 
