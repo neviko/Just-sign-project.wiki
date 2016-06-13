@@ -60,6 +60,6 @@ Total: 21 points.
 
 
 ## Next Iteration
-![Iteration 3](https://github.com/neviko/Diff-sign-project/wiki/iterations-3---Integration)
+[Iteration 3](https://github.com/neviko/Diff-sign-project/wiki/iterations-3---Integration)
 
 
