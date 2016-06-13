@@ -63,7 +63,8 @@ Total: 21 points.
 * Open services that will holds the logic and will make the Trivia- Controller more readable
 * Check all the videos from the client and make sure there is no any mistakes
 * Developing the style of the learning mode
-* Complete unfinished goals from the previous iteration
+* Complete fill the DataBase with the Documents
+* Create contact page with node malier
 
 ## Next Iteration
 [Iteration 3](https://github.com/neviko/Diff-sign-project/wiki/iterations-3---Integration)
