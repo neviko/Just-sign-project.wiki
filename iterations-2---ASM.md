@@ -13,8 +13,8 @@
 * Product Owner: Arie
 
 ## Issues
-*Opened issues
-![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/Itr2/beforeItr2.png
+* Opened issues
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/Itr2/beforeItr2.png)
 
 * Closed issues
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/Itr2/afterItr2.png)
