@@ -26,6 +26,11 @@
    + Now we can run the application from our server
    + we have created all the methods to access and use the data in the database
 
+## Team Cooperation
+We will seperate to pairs and teams for efficient work.
+One pair will build the server side and the database (Mlab and Azure).
+The others will build the UI, client side.
+
 
 * Database (mlab):
    + The struct of the collection is built
