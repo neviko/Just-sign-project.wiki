@@ -1,1 +1,1 @@
-**Welcome to the "Different sign" wiki!**
+**Welcome to the "Just Sign" wiki!**
