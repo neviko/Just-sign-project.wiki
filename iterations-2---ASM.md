@@ -48,8 +48,7 @@ One pair will build the server side and the database (Mlab and Azure).
 The others will build the UI, client side.
 
 
-##Points Summary
-
+## Points Summary
 * Building database - 5 points
 * Create DB Methods (in server side) - 4 points
 * Create Express module - 3 points
@@ -58,6 +57,13 @@ The others will build the UI, client side.
 * Making an instruction button in the game - 2 points
 Total: 21 points.
 
+## Iteration 3 Planning
+* Connect the DB to the Trivia game and Learning mode
+* Finish the Trivia game logic and add some features like timers,score and failures
+* Open services that will holds the logic and will make the Trivia- Controller more readable
+* Check all the videos from the client and make sure there is no any mistakes
+* Developing the style of the learning mode
+* Complete unfinished goals from the previous iteration
 
 ## Next Iteration
 [Iteration 3](https://github.com/neviko/Diff-sign-project/wiki/iterations-3---Integration)
