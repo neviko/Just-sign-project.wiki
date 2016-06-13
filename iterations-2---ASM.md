@@ -6,6 +6,10 @@
 * Finish uploading clips to blob storage
 
 ## Roles
+* Scrum Master: Edi 
+* Product Owner: Arie
+
+## Iteration Result
 
 ## Issues
 
