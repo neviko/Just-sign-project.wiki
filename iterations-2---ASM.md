@@ -24,13 +24,7 @@
 ## Iteration Result
  * Server side:
    + Now we can run the application from our server
-   + we have created all the methods to access and use the data in the database
-
-## Team Cooperation
-We will seperate to pairs and teams for efficient work.
-One pair will build the server side and the database (Mlab and Azure).
-The others will build the UI, client side.
-
+   + we have created all the methods to access and use the data in the databas
 
 * Database (mlab):
    + The struct of the collection is built
@@ -47,5 +41,22 @@ The others will build the UI, client side.
 * Repository
   + We have arranged folders of the application
 
-## Issues
+
+## Team Cooperation
+We will seperate to pairs and teams for efficient work.
+One pair will build the server side and the database (Mlab and Azure).
+The others will build the UI, client side.
+
+
+##Points Summary
+
+* Building database - 5 points
+* Create DB Methods (in server side) - 4 points
+* Create Express module - 3 points
+* Trivia service - 3 points
+* Developement of the logic of the learning mode - 4 points
+* Making an instruction button in the game - 2 points
+Total: 21 points.
+
+
 
