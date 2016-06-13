@@ -21,6 +21,14 @@
 
 
 ## Iteration Result
+ * we created a server side:
+   + Now we can run the application from our server
+
+* We created tables in mlab:
+   + The struct of table is built
+   + We add data into the table
+
+
 
 ## Issues
 
