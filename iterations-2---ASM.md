@@ -30,7 +30,7 @@
    + We add data into the table
 
 * Blob Storage
-  +
+  + We have uploaded all the clips into the data storage
 
 
 
