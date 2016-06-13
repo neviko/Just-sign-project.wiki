@@ -28,6 +28,9 @@
    + The struct of table is built
    + We add data into the table
 
+* Blob Storage
+  +
+
 
 
 ## Issues
