@@ -54,7 +54,6 @@ We are ready for the next iteration
 * fixed the bugs that we found.
 * Re-write the iteration result wiki.
 
-## Points Summary
 
 ## Iteration Conclusion
 * The distributing roles were good and we'll continue with this attitude on the next iterations.
@@ -95,7 +94,5 @@ you can see it here on this photo or on Github by clicking the below Link :
 
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/pointUs_page.png)
 
-## Code review
 
 
-## Next Iteration
