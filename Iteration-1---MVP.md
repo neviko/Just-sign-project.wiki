@@ -11,7 +11,7 @@
 * Create a dummy DB
 * Create the basic home page
 * Open Mlab user
-* Upload clips to blob storage
+* Start uploading clips to blob storage
 * First approach for developing learning mode
 
 ## Roles
