@@ -24,22 +24,22 @@
 ## Iteration Result
  * Server side:
    + Now we can run the application from our server
-   + we have created all the methods to access and use the data in the DataBase
+   + we have created all the methods to access and use the data in the database
 
 
-* Databas (mlab):
+* Database (mlab):
    + The struct of the collection is built
    + We added data to the collection (but not finished yet)  
    + All the route is now working with mongo express
 
 * Blob Storage:
-  + We have uploaded all the clips into the data storage
+  + We have uploaded the clips into the data storage
 
 * Learning mode
   + We developped the logic of the learning mode
   + We developped the struct of the learning mode page
 
-* Repesitory
+* Repository
   + We have arranged folders of the application
 
 ## Issues
