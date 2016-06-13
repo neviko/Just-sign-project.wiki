@@ -25,18 +25,22 @@
  * Server side:
    + Now we can run the application from our server
    + we have created all the methods to access and use the data in the DataBase
-   + we developped the logic of the learning mode
 
 
-* We created tables in mlab:
-   + The struct of table is built
-   + We add data into the table
-   + all the route is now working with mango express
+* Databas (mlab):
+   + The struct of the collection is built
+   + We added data to the collection (but not finished yet)  
+   + All the route is now working with mongo express
 
-* Blob Storage
+* Blob Storage:
   + We have uploaded all the clips into the data storage
 
+* Learning mode
+  + We developped the logic of the learning mode
+  + We developped the struct of the learning mode page
 
+* Repesitory
+  + We have arranged folders of the application
 
 ## Issues
 
