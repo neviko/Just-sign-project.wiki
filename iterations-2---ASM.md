@@ -35,7 +35,7 @@
   + We have uploaded the clips into the data storage
 
 * Learning mode
-  + We developped the logic of the learning mode
+  + We developped the logic of the learning mode by using dummy DB.
   + We developped the struct of the learning mode page
 
 * Repository
