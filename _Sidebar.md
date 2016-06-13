@@ -19,3 +19,4 @@
  * [Iteration 1](https://github.com/neviko/Diff-sign-project/wiki/Iteration-1---MVP)
  * [Iteration 2](https://github.com/neviko/Diff-sign-project/wiki/iterations-2---ASM)
  * [Iteration 3](https://github.com/neviko/Diff-sign-project/wiki/iterations-3---Integration)
+ * [Iteration 4](https://github.com/neviko/Diff-sign-project/wiki/iterations-4---Final Iteration)
