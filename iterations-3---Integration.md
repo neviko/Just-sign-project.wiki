@@ -8,7 +8,7 @@ The main goal of this iteration is to develop the Trivia game logic and develop 
 * Check all the videos from the client and make sure there is no any mistakes
 * Developing the style of the learning mode
 * Complete fill the DataBase with the Documents
-* Create contact page with node malier
+* Create contact page with node mailer
 
 
 #Rules
@@ -47,6 +47,9 @@ fixed the iteration result and make a list for iteration 4
 * we checked all the videos from the client and make sure there is no any mistakes.
 * We developed the style of the learning mode
 * we done unfinished goals from the previous iteration.
+* We finished to create the contact page with node mailer 
+* We improve the style of the contact page
+
 
 
 #Team Cooperation
