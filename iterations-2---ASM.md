@@ -14,10 +14,11 @@
 
 ## Issues
 *Opened issues
-![](Diff-sign-project/wiki_documents/Itr2/beforeItr2.png)
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/Itr2/beforeItr2.png
 
 * Closed issues
-![](Diff-sign-project/wiki_documents/Itr2/afterItr2.png)
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/Itr2/afterItr2.png)
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/Itr2/closedIssuseIrt2.png)
 
 
 ## Iteration Result
