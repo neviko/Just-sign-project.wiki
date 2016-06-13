@@ -64,7 +64,7 @@ Total: 21 points.
 * Check all the videos from the client and make sure there is no any mistakes
 * Developing the style of the learning mode
 * Complete fill the DataBase with the Documents
-* Create contact page with node malier
+* Create contact page with node mailer
 
 ## Next Iteration
 [Iteration 3](https://github.com/neviko/Diff-sign-project/wiki/iterations-3---Integration)
