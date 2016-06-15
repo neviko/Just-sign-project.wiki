@@ -12,6 +12,7 @@ The main goal of this final iteration is to make the final changes, after show t
 
 #Rules
 Scrum Master: Ross10
+
 Product Owner: Arie
 
 
