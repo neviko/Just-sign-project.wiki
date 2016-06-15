@@ -66,7 +66,9 @@ We continue to work as separated teams - front-end side and back-end side.
 
 
 #Status and improvment by images
-![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/ITR4/mobile-home.png)
+
+##mobile phone : 
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/ITR4/collage%20(1).jpg)
 
 
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/ITR3/2.png)
