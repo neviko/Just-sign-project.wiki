@@ -6,10 +6,6 @@
 
 * [Team Page](https://github.com/neviko/Diff-sign-project/wiki/Team-page)
 
-
-* [UML Diagrams](https://github.com/neviko/Diff-sign-project/wiki/uml-diagram)
-
-
 * [User Manual](https://github.com/neviko/Diff-sign-project/wiki/user-manual)
 
 * [Peer Evaluation](https://docs.google.com/forms/d/1kwbQK1jjDF6oIEhnpmhSiPjrd1ZHADa3xdKgjt9HfVI/viewform)
