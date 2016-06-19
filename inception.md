@@ -48,17 +48,6 @@ c)Briefings - From time to time we'll meet with the client, delegate to him the 
 | 5 | Misunderstanding of client requirements | Low | Making an appointment with the client to discuss the details of the of the mission. |
 | 6 | The chemistry between the team members will be bad | Low | We will set a staff meeting. |
 
-## Development
-
-### Tools
-
-### Deployment
-
-### Version Control
-
-### Coding Convention
-
-### Initial Architecture
 
 ![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
 
