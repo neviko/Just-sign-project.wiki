@@ -39,6 +39,39 @@ fixed the iteration result and make a list for iteration 4
 
 
 
+
+# Code review
+####for download all code project of ITR3 click [here](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%203/Diff-sign-project-master%20(2).zip)
+
+
+
+##special codes from ITR3
+
+
+###Trivia - select random answers.
+
+![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%203/triviaService1.png)
+
+
+###Trivia - mix answers that the correct answer do not be at the same place.
+
+![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%203/triviaService2.1.png)
+
+
+
+###Special trivia css
+![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%203/trivia%20css1.png)
+
+
+![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%203/triviaCss2.png)
+
+
+
+###Trivia controller - catch user click and remove data from html to controller
+![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%203/clickOnAnswer.png)
+
+
+
 #Iteration Results
 * we connect to the DB and able to use data from DB .
 * we finish the Trivia game logic and adding timers,score and failures.
