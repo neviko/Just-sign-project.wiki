@@ -27,20 +27,6 @@ Diff-sign is a web application so there is no need to install anything.
 
 ### On our website we support :
 `
-
-1-register (for new users).
-
-
-
-<img src="https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/singUp_page.png" alt="singUp_page" width="500" height="300">
-
-
-2-sign in page (for registers users).
-
-
-<img src="https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/kapara.png" alt="learning_mode" width="500" height="300">
-
-
 3-learning mode - learn letters and words (sorted by categories videos).
 
 <img src="https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/learning_mode.png" alt="learning_mode" width="500" height="300">
