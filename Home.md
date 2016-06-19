@@ -34,7 +34,7 @@ Please visit our wiki for furthur project info:
 - [Iteration 1 - MVP](https://github.com/neviko/Diff-sign-project/wiki/Iteration-1---MVP)
 - [Iteration 2 - Feature X](https://github.com/neviko/Diff-sign-project/wiki/iterations-2---ASM)
 - [Iteration 3 - Feature Y](https://github.com/neviko/Diff-sign-project/wiki/iterations-3---Integration)
-- [Iteration 4 - Feature Z]()
+- [Iteration 4 - Feature Z](https://github.com/neviko/Diff-sign-project/wiki/iterations-4---Final%20Iteration)
 
 
 
