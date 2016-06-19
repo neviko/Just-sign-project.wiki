@@ -20,17 +20,17 @@ Product Owner: Arie
 
 <b>Start-Iteration Meeting</b>
 
-making the site suitable to mobile.
-change the css of the pages.
-Planned points for this final iteration.
-Build the wiki iteration structure.
-we choose other scrum master to divide the tasks between the crew.
+making the site suitable to mobile. <br>
+change the css of the pages.<br>
+Planned points for this final iteration.<br>
+Build the wiki iteration structure.<br>
+we choose other scrum master to divide the tasks between the crew.<br>
 
 
 <b>End-Iteration Meeting</b>
 
-View the iteration result. check what completed and divide the uncompleted tasks between the crew.
-fixed the iteration result.
+View the iteration result. check what completed and divide the uncompleted tasks between the crew.<br>
+fixed the iteration result.<br>
 
 
 #Issues
