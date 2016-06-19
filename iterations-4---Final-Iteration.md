@@ -47,9 +47,9 @@ Product Owner: Arie
 
 #Iteration Results
 * we made the site suitable to mobile.
-* we finish the Trivia game logic and adding timers,score and failures.
-* we fix all trivia bugs.
-* we open trivia service that will holds the logic and will make the Trivia- Controller more readable.
+* we finish both Trivia game and Learning mode style.
+* we played for hours and hours the Trivia game and check the Learning mode to find bugs.
+* we fixed the bugs 
 * we checked all the videos from the client and make sure there is no any mistakes.
 * we done unfinished goals from the previous iteration.
 
