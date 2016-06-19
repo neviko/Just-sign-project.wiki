@@ -17,6 +17,8 @@ This document defines the manner required for further development. ZFR organize 
 * Create the basic home page
 * Open Mlab user
 
+![MEAN app](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/stack-mean-esquema.jpg)
+
 ## Bug Report
 [Bug Report Page](https://github.com/neviko/Diff-sign-project/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
 
