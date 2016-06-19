@@ -27,21 +27,21 @@ Diff-sign is a web application so there is no need to install anything.
 
 ### On our website we support :
 `
-1-learning mode - learn letters and words (sorted by categories videos).
+### 1-learning mode - learn letters and words (sorted by categories videos).
 
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/User-Manual/LearningMode.png)
 
 
 
-2- Game mode - very fun and usefull competitive trivia game.
+### 2- Game mode - very fun and usefull competitive trivia game.
 
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/User-Manual/trivia.png)
 
-3- Contact us page - for report to the panel about wrong content and some other comments.
+### 3- Contact us page - for report to the panel about wrong content and some other comments.
 
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/User-Manual/contactUs.png)
 
-4- Easy and comfortable NavBar - to navigate between the pages in the application.
+### 4- Easy and comfortable NavBar - to navigate between the pages in the application.
 
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/User-Manual/navBar.png)
 
