@@ -20,16 +20,17 @@ Product Owner: Arie
 
 <b>Start-Iteration Meeting</b>
 
-Planned points for this iteration.
+making the site suitable to mobile.
+change the css of the pages.
+Planned points for this final iteration.
 Build the wiki iteration structure.
 we choose other scrum master to divide the tasks between the crew.
 
 
 <b>End-Iteration Meeting</b>
 
-View the iteration result. check what completed.
-Testing the iteration result and open issues on bugs.
-fixed the iteration result and make a list for iteration 4
+View the iteration result. check what completed and divide the uncompleted tasks between the crew.
+fixed the iteration result.
 
 
 #Issues
@@ -45,7 +46,7 @@ fixed the iteration result and make a list for iteration 4
 
 
 #Iteration Results
-* we connect to the DB and able to use data from DB .
+* we made the site suitable to mobile.
 * we finish the Trivia game logic and adding timers,score and failures.
 * we fix all trivia bugs.
 * we open trivia service that will holds the logic and will make the Trivia- Controller more readable.
@@ -75,32 +76,6 @@ We continue to work as separated teams - front-end side and back-end side.
 
 
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/ITR3/3.png)
-
-
-
-
-# Code review
-####for download all code project of ITR4 click [here]()
-
-
-
-##special codes from ITR4
-
-
-###Contact us page-dinamic change code
-
-![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%204/contact.png)
-
-
-###Dynamic resulotion changed by pixel range
-
-![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%204/dinamic%20mobile%20css.png)
-
-
-
-###PhotoShop style
-![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%204/photoShop.png)
-
 
 
 
