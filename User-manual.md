@@ -35,11 +35,11 @@ Diff-sign is a web application so there is no need to install anything.
 
 4- Game mode - very fun and usefull competitive trivia game.
 
-<https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/User-Manual/trivia.png>
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/User-Manual/trivia.png)
 
 5- Contact us page - for report to the panel about wrong content and some other comments.
 
-<https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/User-Manual/contactUs.png>
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/User-Manual/contactUs.png)
 
 
 
