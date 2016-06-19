@@ -20,10 +20,6 @@ c)Briefings - From time to time we'll meet with the client, delegate to him the 
  and add things if necessary and if possible.
 
 
-### Initial Feature List
-
-0.
-
 ### Initial Planning
 
 • familiarity with the organization, retrieving information in specific about the project.
@@ -49,7 +45,7 @@ c)Briefings - From time to time we'll meet with the client, delegate to him the 
 | 6 | The chemistry between the team members will be bad | Low | We will set a staff meeting. |
 
 
-![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
+
 
 
 
