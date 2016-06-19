@@ -8,7 +8,9 @@ This document defines the manner required for further development. ZFR organize 
 * Iteration 3 - butify design, trivia and learning mode
 * Iteration 4 - unitest, design , last things
 
-## [Issues](https://github.com/neviko/Diff-sign-project/issues)
+## [Issues]
+no issues because we learning the Mean app system.
+
 ## [Product Backlog](https://github.com/neviko/Diff-sign-project/labels/0%20-%20Backlog)
 ## Iteration 1 Planning
 * Familiarity with Angular, MongoDB, node.js, Azure
