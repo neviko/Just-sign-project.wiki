@@ -61,8 +61,6 @@ Quality - reliability, availability and flexible to changes.
 technology- new technology.
 
 
-### Initial Test Plan
-
 ## Related Documentation
 - [Risk Management](https://github.com/neviko/Diff-sign-project/wiki/inception#risk-management)
 - [[user manual]]
