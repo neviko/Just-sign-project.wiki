@@ -21,6 +21,35 @@
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/Itr2/closedIssuseIrt2.png)
 
 
+
+
+# Code review
+####for download all code project of ITR2 click [here](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%202/Diff-sign-project-master%20(1).zip)
+
+
+
+##special codes from ITR2
+
+###Server side-connecting to db:
+
+![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%202/db1.png)
+
+![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%202/db2.png)
+
+
+
+###Learning mode-using dummy db
+![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%202/dummyDBInLearningMode.png)
+
+
+
+###Create a video service 
+![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%202/videoService.png)
+
+
+
+
+
 ## Iteration Result
  * Server side:
    + Now we can run the application from our server
