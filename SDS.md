@@ -37,13 +37,6 @@ the words will be sorted by categories.
 
 The admin will be able to add/remove/change any data from data base. 
 
-
-
-
-## UML Diagrams
-
-### Deployment Diagrams
-
 ### CRC Cards & Class Diagrams  
 [class diagram](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/Design/classDiagram.jpg)
 
