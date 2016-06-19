@@ -25,7 +25,7 @@ Diff-sign is a web application so there is no need to install anything.
 
 # Website content
 
-### On our website we support :
+## On our website we support :
 `
 ### 1-learning mode - learn letters and words (sorted by categories videos).
 
