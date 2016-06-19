@@ -29,7 +29,7 @@ Diff-sign is a web application so there is no need to install anything.
 `
 3-learning mode - learn letters and words (sorted by categories videos).
 
-<https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/User-Manual/LearningMode.png>
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/User-Manual/LearningMode.png)
 
 
 
