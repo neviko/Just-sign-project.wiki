@@ -79,6 +79,32 @@ We continue to work as separated teams - front-end side and back-end side.
 
 
 
+# Code review
+####for download all code project of ITR4 click [here]()
+
+
+
+##special codes from ITR4
+
+
+###Contact us page-dinamic change code
+
+![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%204/contact.png)
+
+
+###Dynamic resulotion changed by pixel range
+
+![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%204/dinamic%20mobile%20css.png)
+
+
+
+###PhotoShop style
+![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%204/photoShop.png)
+
+
+
+
+
 # Iteration conclusions
 
 * we finish all our tasks
