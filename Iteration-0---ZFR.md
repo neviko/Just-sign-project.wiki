@@ -2,7 +2,7 @@
 This document defines the manner required for further development. ZFR organize the management and infrastructure aspects.
 
 ## Roles
-* Scrum Master: Uria
+* Scrum Master: raphym
 * Product Owner: Aryeh
 
 ## Milestones
