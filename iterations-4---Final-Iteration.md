@@ -78,18 +78,14 @@ We continue to work as separated teams - front-end side and back-end side.
 
 # Iteration conclusions
 
-* we finish all our tasks
-* we need to keep on unify design
-* we need to be more matched about "everyBody" area code.
-* our team meatting is perfect!
-* all team members work fine !
-* on the next iteration we need to speed up and finish our project
+* we finish all our tasks.
+* we have a great completed product.
+* in the next project - we should be more all together instead to divide into teams.
+* our team meeting were very effective. what we decide is what we implement.
+* all team members work great!
 
 
 
 #Next Iteration
 
-In the next iteration, we will concentrate on :+1: 
-* we want to improve our design , make the website more colorfull with better images and backgrounds.
-* make a big unitest for checking all possible bugs.
-* make a login system (if we have enough time).
+None :)
