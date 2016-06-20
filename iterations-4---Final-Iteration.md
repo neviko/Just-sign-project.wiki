@@ -39,7 +39,7 @@ Product Owner: Arie
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/ITR4/IssueIter4.jpg)
 
 ##closed Issues
-
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/ITR4/issueIters4Hub.jpg)
 
 
 
