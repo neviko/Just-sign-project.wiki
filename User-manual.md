@@ -37,7 +37,7 @@ Diff-sign is a web application so there is no need to install anything.
 
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/User-Manual/trivia.png)
 
-### 3- Contact us page - for report to the panel about wrong content and some other comments.
+### 3- Contact us page - for report to the panel about wrong content and some other comments - like feedback.
 
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/User-Manual/contactUs.png)
 
