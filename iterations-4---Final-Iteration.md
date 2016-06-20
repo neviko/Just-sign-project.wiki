@@ -97,5 +97,3 @@ In the next iteration, we will concentrate on :+1:
 * we want to improve our design , make the website more colorfull with better images and backgrounds.
 * make a big unitest for checking all possible bugs.
 * make a login system (if we have enough time).
-
-Iteration 4
