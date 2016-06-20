@@ -97,7 +97,14 @@ We continue to work as separated teams - front-end side and back-end side.
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/ITR4/Desktop_new.png)
 
 
+## Points Summary
+* fix trivia points bug - 4 points
+* Mute all video - 5 points
+* improve style on learning mode - 3 points
+* change "shay" to "shai" in the url site - 2 points
+* fix trivia bug (the pause-play button ruins the timer ) - 4 points
 
+Total: 18 points.
 
 
 # Iteration conclusions
