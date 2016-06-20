@@ -97,6 +97,17 @@ We continue to work as separated teams - front-end side and back-end side.
 * we gave to a student that not in our crew, that have an ideas to extreme cases to check our application.
 
 
+we used Unit-testing - 
+
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/UnitTesting_triviaLogic/Trivia_Func.png)
+
+<br>
+
+![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/UnitTesting_triviaLogic/Trivia_Tests.png)
+
+
+<br>
+
 #Status and improvment by images
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/ITR3/1.png)
 
