@@ -21,7 +21,7 @@ Diff-sign is a web application so there is no need to install anything.
 
 # how to work with our app?
 
-- choose learn or play -> report problems (if find one)
+- open the application -> choose learn or play -> report problems (if find one) or give feedback.
 
 # Website content
 
