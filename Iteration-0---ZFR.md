@@ -1,6 +1,10 @@
 ## Overview
 This document defines the manner required for further development. ZFR organize the management and infrastructure aspects.
 
+## Roles
+* Scrum Master: Uria
+* Product Owner: Aryeh
+
 ## Milestones
 * Iteration 0 - ZFR
 * Iteration 1 - MVP - Minimum Viable Product
