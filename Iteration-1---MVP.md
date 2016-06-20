@@ -94,6 +94,18 @@ you can see it here on this photo or on Github by clicking the below Link :
 
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/pointUs_page.png)
 
+## Points Summary
+* Rearrange app folder - 1 point
+* Home page - 4 points
+* Create DB dummy - 2 points
+* Trivia game - 3 points
+* Service1 - for the trivia game - 3 points
+* trivia answers mix functoin - 4 points
+* open azure web app and connecting to the git  - 3 points
+* move the app to angular bootstrap - 4 points
+
+Total: 24 points.
+
 
 ## Next Iteration
 [Iteration 2](https://github.com/neviko/Diff-sign-project/wiki/iterations-2---ASM)
