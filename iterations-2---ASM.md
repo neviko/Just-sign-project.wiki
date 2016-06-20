@@ -93,6 +93,7 @@ The others will build the UI, client side.
 * Trivia service - 3 points
 * Developement of the logic of the learning mode - 4 points
 * Making an instruction button in the game - 2 points
+
 Total: 21 points.
 
 ## Iteration 3 Planning
