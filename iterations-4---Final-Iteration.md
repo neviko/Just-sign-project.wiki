@@ -43,6 +43,30 @@ Product Owner: Arie
 
 
 
+# Code review
+####for download all code project of ITR4 click [here](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%204/final.rar)
+
+
+
+##special codes from ITR4
+
+
+###Dynamicly change resolution design on phone
+
+![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%204/dinamic%20mobile%20css.png)
+
+
+###Contact us new design
+
+![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%204/contact.png)
+
+
+
+###PhotoShop
+
+![](https://github.com/neviko/Diff-sign-project/blob/master/code%20review/ITR%204/photoShop.png)
+
+
 #Iteration Results
 * we made the site suitable to mobile.
 * we finish both Trivia game and Learning mode style.
