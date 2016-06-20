@@ -94,7 +94,8 @@ We continue to work as separated teams - front-end side and back-end side.
 * we have our tests for checking if the video is loading from the DB.
 * we will use the Chrome tools as a developer tools, to debug and check some errors that come from our checks functions.
 * we gave the little brothers of the team members to check the game - <b>kids are intended to be our customers</b>.
-* we gave to a student that not in our crew, that have an ideas to extreme cases to check our application.
+* we gave to a student that not in our crew, that have an ideas to extreme cases to check our application
+* writing logs to check our code.
 
 <br>
 
