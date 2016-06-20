@@ -109,6 +109,18 @@ We continue to work as separated teams - front-end side and back-end side.
 ![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/ITR3/3.png)
 
 
+## Points Summary
+* improve the style of the site - 4 points
+* make colorfull background for all the pages - 2 points
+* making a photoShopon the navagtion photos - 3 points
+* use bootstrap class to scroll categories on learning mode - 5 points
+* on trivia, show answers only after video is pause - 5 points
+* change video text from DB..alot of words contains underlines insted spaces - 4 points
+* Adapt learn mode for mobile - 5 points
+* controller of learn mode - 5 points
+* Create footer to all the site pages - 3 points
+
+Total: 36 points.
 
 
 # Iteration conclusions
