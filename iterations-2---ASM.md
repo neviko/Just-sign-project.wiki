@@ -48,6 +48,11 @@
 
 
 
+#Testing
+* We inserted video to the DB using MLab and checked if it was uploaded.
+* printed from CMD rows from the collections and see if give us the right row.
+* check the table from the shell before we wrote it with JS.
+* we made a dummyDB from an array to test the trivia game and learning mode.
 
 
 ## Iteration Result
