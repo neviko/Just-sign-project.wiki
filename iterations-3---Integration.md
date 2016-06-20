@@ -127,4 +127,6 @@ In the next iteration, we will concentrate on :+1:
 * make a big unitest for checking all possible bugs.
 * make a login system (if we have enough time).
 
-Iteration 4
+
+[Iteration 4](https://github.com/neviko/Diff-sign-project/wiki/iterations-4---Final%20Iteration)
+
