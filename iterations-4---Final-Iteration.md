@@ -63,14 +63,6 @@ We continue to work as separated teams - front-end side and back-end side.
 * we gave the little brothers of the team members to check the game - <b>kids are intended to be our customers</b>.
 * we gave to a student that not in our crew, that have an ideas to extreme cases to check our application.
 
-we used Unit-testing - 
-
-![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/UnitTesting_triviaLogic/Trivia_Func.png)
-
-<br>
-
-![](https://github.com/neviko/Diff-sign-project/blob/master/wiki_documents/UnitTesting_triviaLogic/Trivia_Tests.png)
-
 #Status and improvment by images
 
 ##mobile phone : 
